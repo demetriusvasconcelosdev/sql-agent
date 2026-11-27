@@ -1,0 +1,9 @@
+{
+  "name": "sql-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {}
+}
