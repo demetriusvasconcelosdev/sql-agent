@@ -17,6 +17,16 @@ The application accepts a classifier, a query catalog and an execution adapter. 
 Run `node agent.js sample.jsonl total`.
 
 <!-- fluxo -->
+## Regras das consultas
+
+A [seleção da consulta](src/application) só aceita chaves existentes no catálogo. Uma chave conhecida dispensa o classificador. Para linguagem natural, a resposta do modelo local precisa corresponder a uma chave permitida. Qualquer outra resposta gera `Unsupported question` antes da execução.
+
+| Chave | Resultado |
+| --- | --- |
+| `levels` | Contagem de registros agrupada por nível. |
+| `total` | Contagem de todos os registros. |
+| `errors` | Até 20 eventos de erro, sem distinguir maiúsculas e minúsculas no nível, do mais recente para o mais antigo. |
+
 ## Exemplo de execução
 
 Com a opção `levels`, o programa lê os eventos do arquivo JSONL e agrupa os registros pelo nível. A amostra contém uma ocorrência de erro e uma informativa.
