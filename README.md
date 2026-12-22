@@ -15,3 +15,11 @@ The application accepts a classifier, a query catalog and an execution adapter. 
 ## Verification
 
 Run `node agent.js sample.jsonl total`.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+Com a opção `levels`, o programa lê os eventos do arquivo JSONL e agrupa os registros pelo nível. A amostra contém uma ocorrência de erro e uma informativa.
+
+![Contagem dos níveis de log na amostra](docs/fluxo/1.png)
+<!-- /fluxo -->
